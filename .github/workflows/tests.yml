@@ -120,6 +120,7 @@ jobs:
           pip install -r requirements.txt
 
       - name: Кэш моделей
+        if: matrix.lab != 'pt01'
         id: hf-cache
         uses: actions/cache/restore@v4
         with:
@@ -129,9 +130,15 @@ jobs:
       - name: Запуск работы
         run: python ${{ matrix.lab }}/run.py --fast
 
+      - name: Оценка Qwen на отложенном отрывке
+        if: matrix.lab == 'pt02'
+        env:
+          HF_HUB_DISABLE_XET: "1"
+        run: python pt02/bonus.py qwen --eval-only --device cpu
+
       # Кэш сохраняется до тестов: пока тесты красные, модели не качаются заново на каждый пуш
       - name: Сохранить кэш моделей
-        if: steps.hf-cache.outputs.cache-hit != 'true'
+        if: matrix.lab != 'pt01' && steps.hf-cache.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4
         with:
           path: ~/.cache/huggingface

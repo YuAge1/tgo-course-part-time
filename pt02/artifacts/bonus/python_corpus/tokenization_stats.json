@@ -1,0 +1,6 @@
+{
+  "merges": 1500,
+  "train_tokens": 1178363,
+  "val_tokens": 142878,
+  "tokens_per_piece": 1.2982069147122604
+}

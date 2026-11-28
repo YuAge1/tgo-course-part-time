@@ -1,0 +1,31 @@
+{
+  "prompt": "def ",
+  "start_val_loss": 7.42937593460083,
+  "final_val_loss": 2.37485032081604,
+  "runs": [
+    {
+      "temperature": 0,
+      "newlines": 2,
+      "indented_lines": 2,
+      "parentheses_open": 2,
+      "parentheses_closed": 1,
+      "identifiers": 4
+    },
+    {
+      "temperature": 0.7,
+      "newlines": 4,
+      "indented_lines": 4,
+      "parentheses_open": 2,
+      "parentheses_closed": 2,
+      "identifiers": 17
+    },
+    {
+      "temperature": 1.5,
+      "newlines": 3,
+      "indented_lines": 3,
+      "parentheses_open": 1,
+      "parentheses_closed": 0,
+      "identifiers": 22
+    }
+  ]
+}

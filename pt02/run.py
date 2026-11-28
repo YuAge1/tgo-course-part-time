@@ -38,6 +38,9 @@ class Tokenizer:
     def decode(self, ids):
         return "".join(self.tokens[index] for index in ids).replace(END_WORD, " ").strip()
 
+    def split_prompt(self, prompt):
+        return normalize_words(prompt)
+
 
 class CausalAttention(nn.Module):
     def __init__(self, width, heads, context):
@@ -121,7 +124,7 @@ class Generator:
             raise ValueError("Температура должна быть конечной и неотрицательной")
         if top_p is not None and not 0 < top_p <= 1:
             raise ValueError("top_p должен быть в диапазоне (0, 1]")
-        words = normalize_words(prompt)
+        words = self.tokenizer.split_prompt(prompt)
         if not words:
             raise ValueError("Затравка должна содержать хотя бы одно слово")
 
@@ -171,7 +174,7 @@ def measure_loss(model, windows, batch_size):
     return total / len(inputs)
 
 
-def train(model, generator, train_ids, val_ids, steps, batch_size, interval, sample_steps):
+def train(model, generator, train_ids, val_ids, steps, batch_size, interval, sample_steps, prompt=PROMPT):
     optimizer = torch.optim.AdamW(model.parameters(), lr=LR)
     train_rng = torch.Generator().manual_seed(SEED)
     eval_rng = torch.Generator().manual_seed(SEED + 1)
@@ -186,12 +189,14 @@ def train(model, generator, train_ids, val_ids, steps, batch_size, interval, sam
         print(f"step {step:4d}/{steps}: train_loss={train_loss:.4f}, val_loss={val_loss:.4f}", flush=True)
 
     def sample(step):
-        text, _ = generator.generate(PROMPT, 60, temperature=0.8)
-        samples.append({"step": step, "text": f"{PROMPT} {text}".rstrip()})
+        text, _ = generator.generate(prompt, 60, temperature=0.8)
+        separator = "" if prompt[-1].isspace() else " "
+        samples.append({"step": step, "text": f"{prompt}{separator}{text}".rstrip()})
 
     start = perf_counter()
     record(0, measure_loss(model, train_windows, batch_size))
-    sample(0)
+    if 0 in sample_steps:
+        sample(0)
     recent_losses = []
     for step in range(1, steps + 1):
         model.train()
@@ -201,12 +206,19 @@ def train(model, generator, train_ids, val_ids, steps, batch_size, interval, sam
         loss.backward()
         optimizer.step()
         recent_losses.append(loss.detach())
-        if step % interval == 0:
+        if step % interval == 0 or step == steps:
             record(step, torch.stack(recent_losses).mean().item())
             recent_losses.clear()
         if step in sample_steps:
             sample(step)
     return curve, samples, (perf_counter() - start) / 60
+
+
+def write_curve(path, curve):
+    with path.open("w", encoding="utf-8", newline="") as output:
+        writer = csv.DictWriter(output, fieldnames=("step", "train_loss", "val_loss"))
+        writer.writeheader()
+        writer.writerows(curve)
 
 
 def first_repeated_fourgram(ids):
@@ -297,7 +309,7 @@ def main():
     print(f"Training on {device}: {steps} steps, batch={batch}, vocab={len(tokenizer.tokens)}.", flush=True)
     curve, samples, minutes = train(
         model, generator, train_ids, val_ids, steps, batch, interval,
-        (50, 100, steps) if args.fast else (100, 500, steps),
+        (0, 50, 100, steps) if args.fast else (0, 100, 500, steps),
     )
     val_excerpt = val_words[:300 if args.fast else 2000]
     excerpt_ids = torch.tensor(tokenizer.encode(val_excerpt), device=device)
@@ -314,10 +326,7 @@ def main():
 
     ARTIFACTS.mkdir(exist_ok=True)
     write_json(ARTIFACTS / "tiny_config.json", config)
-    with (ARTIFACTS / "train_curve.csv").open("w", encoding="utf-8", newline="") as output:
-        writer = csv.DictWriter(output, fieldnames=("step", "train_loss", "val_loss"))
-        writer.writeheader()
-        writer.writerows(curve)
+    write_curve(ARTIFACTS / "train_curve.csv", curve)
     write_json(ARTIFACTS / "samples.json", {"prompt": PROMPT, "temperature": 0.8, "samples": samples})
     write_json(ARTIFACTS / "generation.json", generation)
     write_json(ARTIFACTS / "eval.json", evaluation)

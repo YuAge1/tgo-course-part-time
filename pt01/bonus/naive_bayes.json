@@ -1,0 +1,39 @@
+{
+  "authors": [
+    "Толстой",
+    "Достоевский"
+  ],
+  "corpora": [
+    "Война и мир",
+    "Преступление и наказание"
+  ],
+  "source_dostoevsky": "https://raw.githubusercontent.com/nevmenandr/word2vec-russian-novels/master/books_before/CrimeAndPunishment.txt",
+  "min_sentence_words": 5,
+  "train_sentences": [
+    21625,
+    9711
+  ],
+  "val_sentences": [
+    2403,
+    1079
+  ],
+  "vocab_size": 55390,
+  "alpha": 1,
+  "confusion_matrix": [
+    [
+      2006,
+      397
+    ],
+    [
+      209,
+      870
+    ]
+  ],
+  "accuracy": 0.8259620907524411,
+  "balanced_accuracy": 0.8205459888145687,
+  "majority_baseline": 0.6901206203331419,
+  "recall": [
+    0.8347898460258011,
+    0.8063021316033364
+  ]
+}

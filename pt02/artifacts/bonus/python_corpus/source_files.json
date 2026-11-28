@@ -1,0 +1,693 @@
+{
+  "url": "https://www.python.org/ftp/python/3.12.7/Python-3.12.7.tgz",
+  "files": [
+    {
+      "path": "Python-3.12.7/Lib/__future__.py",
+      "bytes": 5218
+    },
+    {
+      "path": "Python-3.12.7/Lib/__hello__.py",
+      "bytes": 227
+    },
+    {
+      "path": "Python-3.12.7/Lib/__phello__/__init__.py",
+      "bytes": 97
+    },
+    {
+      "path": "Python-3.12.7/Lib/__phello__/ham/__init__.py",
+      "bytes": 0
+    },
+    {
+      "path": "Python-3.12.7/Lib/__phello__/ham/eggs.py",
+      "bytes": 0
+    },
+    {
+      "path": "Python-3.12.7/Lib/__phello__/spam.py",
+      "bytes": 97
+    },
+    {
+      "path": "Python-3.12.7/Lib/_aix_support.py",
+      "bytes": 4021
+    },
+    {
+      "path": "Python-3.12.7/Lib/_collections_abc.py",
+      "bytes": 32082
+    },
+    {
+      "path": "Python-3.12.7/Lib/_compat_pickle.py",
+      "bytes": 8761
+    },
+    {
+      "path": "Python-3.12.7/Lib/_compression.py",
+      "bytes": 5681
+    },
+    {
+      "path": "Python-3.12.7/Lib/_markupbase.py",
+      "bytes": 14653
+    },
+    {
+      "path": "Python-3.12.7/Lib/_osx_support.py",
+      "bytes": 22023
+    },
+    {
+      "path": "Python-3.12.7/Lib/_py_abc.py",
+      "bytes": 6189
+    },
+    {
+      "path": "Python-3.12.7/Lib/_pydatetime.py",
+      "bytes": 92204
+    },
+    {
+      "path": "Python-3.12.7/Lib/_pydecimal.py",
+      "bytes": 227283
+    },
+    {
+      "path": "Python-3.12.7/Lib/_pyio.py",
+      "bytes": 93593
+    },
+    {
+      "path": "Python-3.12.7/Lib/_pylong.py",
+      "bytes": 10790
+    },
+    {
+      "path": "Python-3.12.7/Lib/_sitebuiltins.py",
+      "bytes": 3128
+    },
+    {
+      "path": "Python-3.12.7/Lib/_strptime.py",
+      "bytes": 24615
+    },
+    {
+      "path": "Python-3.12.7/Lib/_threading_local.py",
+      "bytes": 7220
+    },
+    {
+      "path": "Python-3.12.7/Lib/_weakrefset.py",
+      "bytes": 5893
+    },
+    {
+      "path": "Python-3.12.7/Lib/abc.py",
+      "bytes": 6538
+    },
+    {
+      "path": "Python-3.12.7/Lib/aifc.py",
+      "bytes": 34211
+    },
+    {
+      "path": "Python-3.12.7/Lib/antigravity.py",
+      "bytes": 500
+    },
+    {
+      "path": "Python-3.12.7/Lib/argparse.py",
+      "bytes": 102268
+    },
+    {
+      "path": "Python-3.12.7/Lib/ast.py",
+      "bytes": 64260
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/__init__.py",
+      "bytes": 1220
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/__main__.py",
+      "bytes": 3378
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/base_events.py",
+      "bytes": 77931
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/base_futures.py",
+      "bytes": 1974
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/base_subprocess.py",
+      "bytes": 8869
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/base_tasks.py",
+      "bytes": 2672
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/constants.py",
+      "bytes": 1413
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/coroutines.py",
+      "bytes": 3342
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/events.py",
+      "bytes": 29339
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/exceptions.py",
+      "bytes": 1752
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/format_helpers.py",
+      "bytes": 2404
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/futures.py",
+      "bytes": 14384
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/locks.py",
+      "bytes": 18994
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/log.py",
+      "bytes": 124
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/mixins.py",
+      "bytes": 481
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/proactor_events.py",
+      "bytes": 33500
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/protocols.py",
+      "bytes": 6957
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/queues.py",
+      "bytes": 7974
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/runners.py",
+      "bytes": 7159
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/selector_events.py",
+      "bytes": 48241
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/sslproto.py",
+      "bytes": 31739
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/staggered.py",
+      "bytes": 5687
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/streams.py",
+      "bytes": 27619
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/subprocess.py",
+      "bytes": 7737
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/taskgroups.py",
+      "bytes": 8747
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/tasks.py",
+      "bytes": 37362
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/threads.py",
+      "bytes": 790
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/timeouts.py",
+      "bytes": 5321
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/transports.py",
+      "bytes": 10722
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/trsock.py",
+      "bytes": 2475
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/unix_events.py",
+      "bytes": 53124
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/windows_events.py",
+      "bytes": 32587
+    },
+    {
+      "path": "Python-3.12.7/Lib/asyncio/windows_utils.py",
+      "bytes": 5060
+    },
+    {
+      "path": "Python-3.12.7/Lib/base64.py",
+      "bytes": 20635
+    },
+    {
+      "path": "Python-3.12.7/Lib/bdb.py",
+      "bytes": 32725
+    },
+    {
+      "path": "Python-3.12.7/Lib/bisect.py",
+      "bytes": 3423
+    },
+    {
+      "path": "Python-3.12.7/Lib/bz2.py",
+      "bytes": 11847
+    },
+    {
+      "path": "Python-3.12.7/Lib/cProfile.py",
+      "bytes": 6556
+    },
+    {
+      "path": "Python-3.12.7/Lib/calendar.py",
+      "bytes": 25440
+    },
+    {
+      "path": "Python-3.12.7/Lib/cgi.py",
+      "bytes": 34420
+    },
+    {
+      "path": "Python-3.12.7/Lib/cgitb.py",
+      "bytes": 12421
+    },
+    {
+      "path": "Python-3.12.7/Lib/chunk.py",
+      "bytes": 5500
+    },
+    {
+      "path": "Python-3.12.7/Lib/cmd.py",
+      "bytes": 14873
+    },
+    {
+      "path": "Python-3.12.7/Lib/code.py",
+      "bytes": 10962
+    },
+    {
+      "path": "Python-3.12.7/Lib/codecs.py",
+      "bytes": 36870
+    },
+    {
+      "path": "Python-3.12.7/Lib/codeop.py",
+      "bytes": 5908
+    },
+    {
+      "path": "Python-3.12.7/Lib/collections/__init__.py",
+      "bytes": 52378
+    },
+    {
+      "path": "Python-3.12.7/Lib/collections/abc.py",
+      "bytes": 119
+    },
+    {
+      "path": "Python-3.12.7/Lib/colorsys.py",
+      "bytes": 4062
+    },
+    {
+      "path": "Python-3.12.7/Lib/compileall.py",
+      "bytes": 20507
+    },
+    {
+      "path": "Python-3.12.7/Lib/concurrent/__init__.py",
+      "bytes": 38
+    },
+    {
+      "path": "Python-3.12.7/Lib/concurrent/futures/__init__.py",
+      "bytes": 1583
+    },
+    {
+      "path": "Python-3.12.7/Lib/concurrent/futures/_base.py",
+      "bytes": 22833
+    },
+    {
+      "path": "Python-3.12.7/Lib/concurrent/futures/process.py",
+      "bytes": 36351
+    },
+    {
+      "path": "Python-3.12.7/Lib/concurrent/futures/thread.py",
+      "bytes": 8884
+    },
+    {
+      "path": "Python-3.12.7/Lib/configparser.py",
+      "bytes": 53789
+    },
+    {
+      "path": "Python-3.12.7/Lib/contextlib.py",
+      "bytes": 27637
+    },
+    {
+      "path": "Python-3.12.7/Lib/contextvars.py",
+      "bytes": 129
+    },
+    {
+      "path": "Python-3.12.7/Lib/copy.py",
+      "bytes": 8412
+    },
+    {
+      "path": "Python-3.12.7/Lib/copyreg.py",
+      "bytes": 7614
+    },
+    {
+      "path": "Python-3.12.7/Lib/crypt.py",
+      "bytes": 3913
+    },
+    {
+      "path": "Python-3.12.7/Lib/csv.py",
+      "bytes": 16386
+    },
+    {
+      "path": "Python-3.12.7/Lib/ctypes/__init__.py",
+      "bytes": 18210
+    },
+    {
+      "path": "Python-3.12.7/Lib/ctypes/_aix.py",
+      "bytes": 12505
+    },
+    {
+      "path": "Python-3.12.7/Lib/ctypes/_endian.py",
+      "bytes": 2535
+    },
+    {
+      "path": "Python-3.12.7/Lib/ctypes/macholib/__init__.py",
+      "bytes": 154
+    },
+    {
+      "path": "Python-3.12.7/Lib/ctypes/macholib/dyld.py",
+      "bytes": 5024
+    },
+    {
+      "path": "Python-3.12.7/Lib/ctypes/macholib/dylib.py",
+      "bytes": 960
+    },
+    {
+      "path": "Python-3.12.7/Lib/ctypes/macholib/framework.py",
+      "bytes": 1105
+    },
+    {
+      "path": "Python-3.12.7/Lib/ctypes/util.py",
+      "bytes": 13959
+    },
+    {
+      "path": "Python-3.12.7/Lib/ctypes/wintypes.py",
+      "bytes": 5629
+    },
+    {
+      "path": "Python-3.12.7/Lib/curses/__init__.py",
+      "bytes": 3369
+    },
+    {
+      "path": "Python-3.12.7/Lib/curses/ascii.py",
+      "bytes": 2543
+    },
+    {
+      "path": "Python-3.12.7/Lib/curses/has_key.py",
+      "bytes": 5634
+    },
+    {
+      "path": "Python-3.12.7/Lib/curses/panel.py",
+      "bytes": 87
+    },
+    {
+      "path": "Python-3.12.7/Lib/curses/textpad.py",
+      "bytes": 7754
+    },
+    {
+      "path": "Python-3.12.7/Lib/dataclasses.py",
+      "bytes": 62085
+    },
+    {
+      "path": "Python-3.12.7/Lib/datetime.py",
+      "bytes": 268
+    },
+    {
+      "path": "Python-3.12.7/Lib/dbm/__init__.py",
+      "bytes": 5882
+    },
+    {
+      "path": "Python-3.12.7/Lib/dbm/dumb.py",
+      "bytes": 11594
+    },
+    {
+      "path": "Python-3.12.7/Lib/dbm/gnu.py",
+      "bytes": 72
+    },
+    {
+      "path": "Python-3.12.7/Lib/dbm/ndbm.py",
+      "bytes": 70
+    },
+    {
+      "path": "Python-3.12.7/Lib/decimal.py",
+      "bytes": 2805
+    },
+    {
+      "path": "Python-3.12.7/Lib/difflib.py",
+      "bytes": 83308
+    },
+    {
+      "path": "Python-3.12.7/Lib/dis.py",
+      "bytes": 30209
+    },
+    {
+      "path": "Python-3.12.7/Lib/doctest.py",
+      "bytes": 106749
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/__init__.py",
+      "bytes": 1764
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/_encoded_words.py",
+      "bytes": 8541
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/_header_value_parser.py",
+      "bytes": 110393
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/_parseaddr.py",
+      "bytes": 17821
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/_policybase.py",
+      "bytes": 15535
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/base64mime.py",
+      "bytes": 3551
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/charset.py",
+      "bytes": 17063
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/contentmanager.py",
+      "bytes": 10588
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/encoders.py",
+      "bytes": 1778
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/errors.py",
+      "bytes": 3814
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/feedparser.py",
+      "bytes": 22796
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/generator.py",
+      "bytes": 20815
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/header.py",
+      "bytes": 24092
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/headerregistry.py",
+      "bytes": 20819
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/iterators.py",
+      "bytes": 2129
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/message.py",
+      "bytes": 48109
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/mime/__init__.py",
+      "bytes": 0
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/mime/application.py",
+      "bytes": 1321
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/mime/audio.py",
+      "bytes": 3094
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/mime/base.py",
+      "bytes": 914
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/mime/image.py",
+      "bytes": 3726
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/mime/message.py",
+      "bytes": 1315
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/mime/multipart.py",
+      "bytes": 1619
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/mime/nonmultipart.py",
+      "bytes": 689
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/mime/text.py",
+      "bytes": 1394
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/parser.py",
+      "bytes": 4975
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/policy.py",
+      "bytes": 10614
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/quoprimime.py",
+      "bytes": 9864
+    },
+    {
+      "path": "Python-3.12.7/Lib/email/utils.py",
+      "bytes": 16071
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/__init__.py",
+      "bytes": 5884
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/aliases.py",
+      "bytes": 15677
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/ascii.py",
+      "bytes": 1248
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/base64_codec.py",
+      "bytes": 1533
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/big5.py",
+      "bytes": 1019
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/big5hkscs.py",
+      "bytes": 1039
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/bz2_codec.py",
+      "bytes": 2249
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/charmap.py",
+      "bytes": 2084
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/cp037.py",
+      "bytes": 13121
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/cp1006.py",
+      "bytes": 13568
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/cp1026.py",
+      "bytes": 13113
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/cp1125.py",
+      "bytes": 34597
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/cp1140.py",
+      "bytes": 13105
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/cp1250.py",
+      "bytes": 13686
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/cp1251.py",
+      "bytes": 13361
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/cp1252.py",
+      "bytes": 13511
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/cp1253.py",
+      "bytes": 13094
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/cp1254.py",
+      "bytes": 13502
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/cp1255.py",
+      "bytes": 12466
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/cp1256.py",
+      "bytes": 12814
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/cp1257.py",
+      "bytes": 13374
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/cp1258.py",
+      "bytes": 13364
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/cp273.py",
+      "bytes": 14132
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/cp424.py",
+      "bytes": 12055
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/cp437.py",
+      "bytes": 34564
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/cp500.py",
+      "bytes": 13121
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/cp720.py",
+      "bytes": 13686
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/cp737.py",
+      "bytes": 34681
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/cp775.py",
+      "bytes": 34476
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/cp850.py",
+      "bytes": 34105
+    },
+    {
+      "path": "Python-3.12.7/Lib/encodings/cp852.py",
+      "bytes": 35002
+    }
+  ]
+}

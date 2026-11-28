@@ -1,0 +1,33 @@
+{
+  "batch": 16,
+  "context": 128,
+  "runs": [
+    {
+      "d_model": 64,
+      "n_params": 406142,
+      "steps": 500,
+      "train_loss": 5.073649883270264,
+      "val_loss": 5.18670244216919,
+      "train_minutes": 0.11187728499935475,
+      "device": "cuda"
+    },
+    {
+      "d_model": 128,
+      "n_params": 1203966,
+      "steps": 500,
+      "train_loss": 4.955366611480713,
+      "val_loss": 5.116591739654541,
+      "train_minutes": 0.15733140833326614,
+      "device": "cuda"
+    },
+    {
+      "d_model": 256,
+      "n_params": 3979262,
+      "steps": 500,
+      "train_loss": 5.982184886932373,
+      "val_loss": 6.031666088104248,
+      "train_minutes": 0.3631643616662283,
+      "device": "cuda"
+    }
+  ]
+}

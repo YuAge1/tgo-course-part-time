@@ -1,0 +1,13 @@
+{
+  "n_params": 1220414,
+  "steps": 500,
+  "batch": 16,
+  "d_model": 128,
+  "n_layers": 4,
+  "n_heads": 4,
+  "context": 128,
+  "lr": 0.001,
+  "vocab_size": 1598,
+  "train_minutes": 0.18668626166666702,
+  "device": "cuda"
+}

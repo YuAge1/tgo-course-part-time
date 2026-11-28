@@ -14,7 +14,7 @@ assignments/*/solution/
 part-time/assignments/*/solution/
 
 # артефакты работ коммитятся, корпусы нет
-!*/artifacts/*.csv
+!*/artifacts/**/*.csv
 !assignments/*/examples/*.csv
 !part-time/assignments/*/examples/*.csv
 */corpus.txt
